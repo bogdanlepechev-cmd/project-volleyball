@@ -1,0 +1,26 @@
+.notFound {
+    text-align: center;
+    padding: 100px 0;
+
+    h3 {
+        font-size: 32px;
+        color: #fff;
+    }
+
+    :global(.ant-btn) {
+        height: 55px;
+        padding: 0 50px;
+        font-size: 18px;
+    }
+
+    .errorCode {
+        font-size: 72px;
+        color: red;
+    }
+
+    .text {
+        color: #d4d3d3;
+        font-size: 30px;
+        margin-bottom: 24px;
+    }
+}

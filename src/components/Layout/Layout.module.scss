@@ -1,0 +1,46 @@
+.layout {
+    display: flex;
+    flex-direction: column;
+    background: none;
+    min-height: 100vh;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    padding: 0 120px;
+    background: #020024;
+}
+
+.menu {
+    flex: 1;
+    gap: 10px;
+    font-size: 18px;
+    background: none;
+
+    :global(.ant-menu-title-content) {
+        color: #ffffff !important;
+    }
+}
+
+.content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    padding: 45px;
+    border-radius: 8px;
+}
+
+.footer {
+    flex-shrink: 0;
+    text-align: center;
+    font-size: 16px;
+    height: 65px;
+    background: #000;
+    color: #fff;
+}

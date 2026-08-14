@@ -1,0 +1,52 @@
+.postsPage {
+    max-width: 900px;
+    margin: 0 auto;
+
+    h1 {
+        text-align: center;
+        font-size: 44px;
+        color: #fff;
+        text-shadow: 0 0 35px #fff;
+        margin-bottom: 30px;
+    }
+
+    .postItem {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 12px;
+        padding: 20px 24px;
+        margin-bottom: 16px;
+        transition: all 0.3s ease;
+
+        &:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(0, 212, 255, 0.4);
+            transform: translateY(-6px);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+        }
+    }
+
+    .postLink {
+        text-decoration: none;
+
+        h4 {
+            margin: 0 0 8px 0;
+            color: gold;
+            text-shadow: 0 0 15px gold;
+            font-size: 26px;
+            font-weight: 700;
+            transition: color 0.2s;
+
+            &:hover {
+                color: #5bfe03;
+                text-shadow: 0 0 15px #5bfe03;
+            }
+        }
+    }
+
+    .postBody {
+        color: #ffffff;
+        font-size: 16px;
+        line-height: 1.5;
+    }
+}

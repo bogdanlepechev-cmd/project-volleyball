@@ -1,0 +1,53 @@
+.postDetail {
+    padding: 3px;
+
+    color: #fff;
+    text-shadow: 0 0 25px #fff;
+
+    :global(.ant-typography) {
+        color: #fff !important;
+    }
+
+    .contentWrapper {
+        display: flex;
+        gap: 60px;
+        align-items: flex-start;
+    }
+
+    .playerImage {
+        max-width: 100%;
+        max-height: 500px;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+    .body {
+        font-size: 20px;
+        line-height: 1.2;
+        color: #fff;
+        margin-top: 25px;
+    }
+
+    .textColumn {
+        flex: 1;
+    }
+
+    .backButton {
+        margin-top: 40px;
+    }
+}
+
+.errorContainer {
+    text-align: center;
+    padding: 160px 0;
+
+    .errorTitle {
+        color: #ff4d4f !important;
+        font-size: 52px;
+    }
+
+    .errorText {
+        color: #ffffff !important;
+        font-size: 24px;
+    }
+}
